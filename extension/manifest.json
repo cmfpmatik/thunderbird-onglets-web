@@ -2,11 +2,11 @@
   "manifest_version": 2,
   "name": "Bouton Barré et onglets web",
   "description": "Bouton « Barré » dans la fenêtre de rédaction, et boutons ou menu déroulant pour ouvrir vos sites web dans des onglets de Thunderbird.",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "author": "CMFP MATIK / OARCES",
   "browser_specific_settings": {
     "gecko": {
-      "id": "bouton-barre@cmfpmatik.github.io",
+      "id": "onglets-web@cmfpmatik.github.io",
       "strict_min_version": "140.0"
     }
   },

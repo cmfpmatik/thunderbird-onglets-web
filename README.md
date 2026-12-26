@@ -17,6 +17,8 @@ Extension pour Thunderbird 140 ou plus récent. Elle ajoute :
 
 Pour configurer : **Onglets web › Configurer les onglets…**
 
+Le « Bouton Barré » de [Webmail pour Thunderbird](https://github.com/cmfpmatik/thunderbird-webmail) est une autre extension : inutile d'installer les deux, sinon le bouton Barré apparaît en double.
+
 ## Accessibilité
 
 - Menu et configuration utilisables au clavier : Alt+Maj+O ouvre le menu, puis flèches, Début, Fin ou première lettre du site.
@@ -30,7 +32,7 @@ cd thunderbird-onglets-web
 ./build.sh
 ```
 
-Puis, dans Thunderbird : **menu ≡ › Modules complémentaires et thèmes › roue dentée › Installer un module depuis un fichier…** et choisissez `dist/bouton-barre.xpi`.
+Puis, dans Thunderbird : **menu ≡ › Modules complémentaires et thèmes › roue dentée › Installer un module depuis un fichier…** et choisissez `dist/onglets-web.xpi`.
 
 ## Autorisations et vie privée
 

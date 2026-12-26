@@ -17,6 +17,8 @@ Extension for Thunderbird 140 or later, with a French interface. It adds:
 
 To configure: **Onglets web › Configurer les onglets…**
 
+The "Bouton Barré" from [Webmail pour Thunderbird](https://github.com/cmfpmatik/thunderbird-webmail) is a separate extension: there is no need to install both, or the strikethrough button appears twice.
+
 ## Accessibility
 
 - The menu and settings work with the keyboard: Alt+Shift+O opens the menu, then use the arrow keys, Home, End or a site's first letter.
@@ -30,7 +32,7 @@ cd thunderbird-onglets-web
 ./build.sh
 ```
 
-Then in Thunderbird: **menu ≡ › Add-ons and Themes › gear icon › Install Add-on From File…** and choose `dist/bouton-barre.xpi`.
+Then in Thunderbird: **menu ≡ › Add-ons and Themes › gear icon › Install Add-on From File…** and choose `dist/onglets-web.xpi`.
 
 ## Permissions and privacy
 

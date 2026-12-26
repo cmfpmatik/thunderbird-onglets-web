@@ -1,5 +1,9 @@
 # Journal des modifications
 
+## 1.2.1
+
+- Identifiant propre (`onglets-web@cmfpmatik.github.io`) : l'extension est désormais distincte du « Bouton Barré » fourni avec Webmail pour Thunderbird. Les sites configurés avec une version précédente sont à ajouter de nouveau.
+
 ## 1.2.0
 
 - Dépôt séparé de [Webmail pour Thunderbird](https://github.com/cmfpmatik/thunderbird-webmail).
