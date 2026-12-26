@@ -1,0 +1,50 @@
+{
+  "manifest_version": 2,
+  "name": "Bouton Barré et onglets web",
+  "description": "Bouton « Barré » dans la fenêtre de rédaction, et boutons ou menu déroulant pour ouvrir vos sites web dans des onglets de Thunderbird.",
+  "version": "1.2.0",
+  "author": "CMFP MATIK / OARCES",
+  "browser_specific_settings": {
+    "gecko": {
+      "id": "bouton-barre@cmfpmatik.github.io",
+      "strict_min_version": "140.0"
+    }
+  },
+  "icons": {
+    "32": "onglets.svg",
+    "64": "onglets.svg"
+  },
+  "background": {
+    "scripts": ["liens.js", "background.js", "cookies.js", "compat.js"]
+  },
+  "compose_action": {
+    "default_title": "Barré",
+    "default_icon": "icon.svg",
+    "default_area": "formattoolbar"
+  },
+  "browser_action": {
+    "default_title": "Onglets web",
+    "default_icon": "onglets.svg",
+    "default_popup": "menu.html",
+    "default_windows": ["normal", "messageDisplay"],
+    "allowed_spaces": []
+  },
+  "commands": {
+    "_execute_browser_action": {
+      "suggested_key": { "default": "Alt+Shift+O" },
+      "description": "Ouvrir le menu « Onglets web »"
+    }
+  },
+  "options_ui": {
+    "page": "options.html",
+    "open_in_tab": true
+  },
+  "permissions": [
+    "compose",
+    "cookies",
+    "storage",
+    "webRequest",
+    "webRequestBlocking",
+    "*://*/*"
+  ]
+}

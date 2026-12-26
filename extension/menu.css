@@ -1,0 +1,13 @@
+:root { color-scheme: light dark; font: menu; }
+body { margin: 0; padding: .3rem; min-width: 15rem; max-width: 26rem; }
+button {
+  display: flex; align-items: center; gap: .7rem; box-sizing: border-box; width: 100%;
+  min-height: 2rem; padding: .4rem .7rem; border: 0; border-radius: 4px;
+  background: none; color: inherit; font: inherit; text-align: start;
+}
+button:hover { background: color-mix(in srgb, currentColor 13%, transparent); }
+button:focus { outline: 2px solid currentColor; outline-offset: -2px; }
+button img { width: 1.4rem; height: 1.4rem; object-fit: contain; flex: none; }
+button span { overflow-wrap: anywhere; }
+hr { margin: .3rem 0; border: 0; border-top: 1px solid GrayText; }
+p { margin: .5rem .7rem; }
